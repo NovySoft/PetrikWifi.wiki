@@ -9,6 +9,6 @@ Ma már egyre több operációs rendszer és eszköz **kötelezővé teszi** a t
 A tanúsítvány beállítása eszközönként eltérő lehet. <br>
 
 Elérhető leírások:
-- [Samsung](samsung.md)
+- [Samsung](samsung)
 - [iPhone](TODO)
 - [Windows](TODO)

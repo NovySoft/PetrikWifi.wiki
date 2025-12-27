@@ -11,4 +11,4 @@ Készen állsz? Vágjunk bele: [Regisztráció lépésről-lépésre](Regisztrá
 
 ### Probléma a csatlakozással?
 
-Látogasd meg a [Tanúsítvány](Tanúsítvány.md) oldalt.
+Látogasd meg a [Tanúsítvány](Tanúsítvány) oldalt.

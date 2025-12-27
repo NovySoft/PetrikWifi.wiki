@@ -39,4 +39,4 @@ Az oldal közepén található felhasználó mezőt érdemes feljegyezni, hiszen
 Ha mindent jól csináltunk:<br>
 ![siker](images/registration/siker.png)<br>
 
-A tanúsítványról a következő oldalon olvashatsz: [Tanúsítvány](Tanúsítvány.md)
+A tanúsítványról a következő oldalon olvashatsz: [Tanúsítvány](Tanúsítvány)
